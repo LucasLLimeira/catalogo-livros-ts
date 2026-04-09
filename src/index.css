@@ -1,0 +1,149 @@
+:root {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #111827;
+  background: #f3f4f6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 32px 16px;
+}
+
+.app h1 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.book-form {
+  display: grid;
+  grid-template-columns: 2fr 2fr 1fr auto;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.book-form input,
+.book-form select,
+.book-form button,
+.book-item__actions button {
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  padding: 10px 12px;
+  font-size: 0.95rem;
+}
+
+.book-form button {
+  border: none;
+  background: #2563eb;
+  color: #ffffff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.book-form button:disabled,
+.book-item__actions button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.book-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.book-item {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 12px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: center;
+}
+
+.book-item__content h3 {
+  margin: 0 0 4px;
+  font-size: 1.05rem;
+}
+
+.book-item__content p {
+  margin: 0 0 8px;
+  color: #4b5563;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.badge--read {
+  color: #065f46;
+  background: #d1fae5;
+}
+
+.badge--unread {
+  color: #92400e;
+  background: #fef3c7;
+}
+
+.book-item__actions {
+  display: flex;
+  gap: 8px;
+}
+
+.book-item__actions button {
+  border: none;
+  background: #f3f4f6;
+  cursor: pointer;
+}
+
+.book-item__actions button.danger {
+  background: #ef4444;
+  color: #ffffff;
+}
+
+.loading,
+.empty {
+  text-align: center;
+  color: #4b5563;
+}
+
+.error {
+  margin: 0 0 12px;
+  color: #b91c1c;
+  background: #fee2e2;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+@media (max-width: 720px) {
+  .book-form {
+    grid-template-columns: 1fr;
+  }
+
+  .book-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
